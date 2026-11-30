@@ -1,0 +1,21 @@
+# Python virtual environments
+venv/
+.env/
+.venv/
+
+# Compiled Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local vector index caches (per-campaign or per-category)
+user-data/**/*.index/
+.user-data/.vector_cache/
+
+# Active campaign saves
+user-data/saves/
+user-data/saves/*.save
+
+# OS-specific
+.DS_Store

@@ -1,0 +1,14 @@
+model:
+  provider: openai
+  base_url: http://localhost:11434/v1
+  api_key: ollama
+  name: eddie
+
+skills:
+  external_dirs:
+    - /absolute/path/to/EDDIE/skills
+
+ttrpg:
+  rules_dir: /absolute/path/to/EDDIE/user-data/rules
+  campaigns_dir: /absolute/path/to/EDDIE/user-data/campaigns
+  lore_dir: /absolute/path/to/EDDIE/user-data/lore

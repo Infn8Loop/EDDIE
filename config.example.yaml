@@ -1,0 +1,21 @@
+# Hermes configuration for EDDIE (Enlightened Dragons and Dungeon Intelligence Engine)
+# Copy to ~/.hermes/config.yaml and edit as needed
+
+provider: custom
+
+# Mount external directory containing SKILL.md files
+skills:
+  external_dirs:
+    - /home/remote/EDDIE/skills
+    # Or use relative path syntax (if supported):
+    #   - ${HERMES_SKILL_DIR}/tabletop-rpg
+    #   - ${HERMES_SKILL_DIR}/ttrpg-dungeon-master
+
+# TTRPG-specific directories referenced by skills and scripts
+ttrpg:
+  rules_dir: "/home/remote/EDDIE/user-data/rules"
+  campaigns_dir: "/home/remote/EDDIE/user-data/campaigns"
+  lore_dir: "/home/remote/EDDIE/user-data/lore"
+
+# Default model (editable per-profile)
+model: qwen3.5:4b
