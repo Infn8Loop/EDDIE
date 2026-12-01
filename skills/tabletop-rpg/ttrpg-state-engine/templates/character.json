@@ -1,0 +1,27 @@
+{
+  "player_id": "",
+  "name": "",
+  "description": "",
+  "special_skill": "",
+  "artifact_or_weapon": "",
+  "hp": 20,
+  "max_hp": 20,
+  "mp": 10,
+  "max_mp": 10,
+  "stats": {
+    "STR": 0,
+    "DEX": 0,
+    "CON": 0,
+    "INT": 0,
+    "WIS": 0,
+    "CHA": 0
+  },
+  "inventory": [],
+  "spell_slots": {
+    "level_1": 2,
+    "level_2": 0
+  },
+  "conditions": [],
+  "active": true,
+  "milestone_xp": 0
+}

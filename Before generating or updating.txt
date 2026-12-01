@@ -1,0 +1,19 @@
+Before generating or updating any reference or starter files for ~/EDDIE/, follow these exact architectural rules for how the TTRPG Dungeon Master engine consumes each file type at runtime:
+
+1. Rules Files (~/EDDIE/skills/tabletop-rpg/ttrpg-dungeon-master/references/rules.default.md and ~/EDDIE/user-data/rules/*.md):
+   - Runtime role: At session startup, the player selects one rules file. Its contents govern action resolution, dice checks, combat turns, HP/MP/resource math, and rest/advancement mechanics for the entire session, modulated by Difficulty Level (Easy, Normal, Hard) and Gamemaster Creativity (Wild, Normal, Strict).
+   - Authoring rules: Keep rules self-contained, modular, and under ~1,500 words so they fit comfortably alongside retrieved lore without crowding context. Never reference external proprietary rulebooks; write complete, self-explanatory mechanics.
+
+2. Campaign Files (~/EDDIE/user-data/campaigns/*.md):
+   - Runtime role: At startup, the player selects either a fresh Campaign Starter (defining premise, starting location, opening hook, key NPCs, and secret GM plot threads) or an existing Session Save (containing continuity recap, character sheets, inventory, HP/MP, facing direction, and active difficulty/creativity settings).
+   - Authoring rules: Clearly separate "## Public Premise & Opening Hook" from "## GM Secrets & Hidden Plot Threads" so the DM never leaks spoilers into player narration.
+
+3. Lore Files (~/EDDIE/user-data/lore/*.md, .txt, .pdf):
+   - Runtime role: Players select one or more lore files at startup. Short files are read directly; large worldbooks or pop-culture archives are chunked and indexed into <lore_dir>/.index/ via ingest_lore.py and queried dynamically during gameplay via query_lore.py whenever factions, places, items, or history enter a scene.
+   - Authoring rules: Write lore as clear, factual, well-headed encyclopedic entries (factions, geography, magic/tech rules, historical events, notable figures) rather than railroading scripts, so RAG retrieval returns clean, modular world facts.
+
+4. Literary Style & Genre Guides (~/EDDIE/skills/tabletop-rpg/ttrpg-dungeon-master/references/literary-styles.md):
+   - Runtime role: Loaded on demand when the player picks or describes a genre at startup. Calibrates the DM's prose cadence, vocabulary, sensory focus, and story tropes/plot engines.
+   - Authoring rules: Every sample turn inside style guides must use TTS-friendly plain text (no heavy Markdown headers, tables, or symbol clutter) and end with "What do you do next?".
+
+Acknowledge these four file contracts and verify ~/EDDIE/ exists before proceeding.

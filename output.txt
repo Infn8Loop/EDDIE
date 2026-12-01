@@ -1,0 +1,72 @@
+{
+  "difficulty_options": [
+    "easy",
+    "normal",
+    "hard"
+  ],
+  "creativity_options": [
+    "wild",
+    "normal",
+    "strict"
+  ],
+  "rulesets": [
+    {
+      "index": 1,
+      "name": "rules.default.md",
+      "path": "/home/remote/EDDIE/skills/tabletop-rpg/ttrpg-dungeon-master/references/rules.default.md",
+      "source": "built-in"
+    },
+    {
+      "index": 2,
+      "name": "narrative-rules-light.md",
+      "path": "/home/remote/EDDIE/user-data/rules/narrative-rules-light.md",
+      "source": "user-data"
+    }
+  ],
+  "campaigns": [
+    {
+      "index": 1,
+      "name": "sunken-reliquary .md",
+      "path": "/home/remote/EDDIE/user-data/campaigns/sunken-reliquary .md",
+      "type": "campaign_starter"
+    },
+    {
+      "index": 2,
+      "name": "the_holy_grail.md",
+      "path": "/home/remote/EDDIE/user-data/campaigns/the_holy_grail.md",
+      "type": "campaign_starter"
+    }
+  ],
+  "lore_files": [
+    {
+      "index": 1,
+      "name": "shattered-reach.md",
+      "path": "/home/remote/EDDIE/user-data/lore/shattered-reach.md",
+      "words": 135,
+      "mode": "direct_inline"
+    }
+  ]
+}
+Found 3 SKILL.md file(s) under /home/remote/EDDIE/skills
+[FAIL] /home/remote/EDDIE/skills/tabletop-rpg/ttrpg-lore-rag/SKILL.md: Unexpected error - expected a single document in the stream
+  in "<unicode string>", line 2, column 1:
+    name: ttrpg-lore-rag
+    ^
+but found another document
+  in "<unicode string>", line 19, column 1:
+    ---
+    ^
+[FAIL] /home/remote/EDDIE/skills/tabletop-rpg/ttrpg-state-engine/SKILL.md: Unexpected error - expected a single document in the stream
+  in "<unicode string>", line 2, column 1:
+    name: ttrpg-state-engine
+    ^
+but found another document
+  in "<unicode string>", line 9, column 1:
+    ---
+    ^
+[FAIL] /home/remote/EDDIE/skills/tabletop-rpg/ttrpg-dungeon-master/references/rules.default.md: YAML frontmatter does not start at byte 0
+
+3 file(s) failed validation:
+  - /home/remote/EDDIE/skills/tabletop-rpg/ttrpg-lore-rag/SKILL.md
+  - /home/remote/EDDIE/skills/tabletop-rpg/ttrpg-state-engine/SKILL.md
+  - /home/remote/EDDIE/skills/tabletop-rpg/ttrpg-dungeon-master/references/rules.default.md

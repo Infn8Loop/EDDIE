@@ -1,0 +1,17 @@
+x 2026-11-30 Initialize ~/EDDIE/ Git repository, LICENSE, Modelfile, README.md, config.example.yaml, and requirements.txt +EDDIE @repo
+x 2026-11-30 Create scripts/validate_skills.py for YAML frontmatter and path checks +EDDIE @repo
+x 2026-11-30 Build ttrpg-state-engine templates (character.json, world_state.json) +EDDIE @state-engine
+x 2026-11-30 Implement roll_dice.py, state_manager.py (with group/leader action recording), and render_map.py +EDDIE @state-engine
+x 2026-11-30 Write ttrpg-state-engine/SKILL.md and shell test scripts +EDDIE @state-engine
+x 2026-11-30 Add default ruleset at skills/tabletop-rpg/ttrpg-dungeon-master/references/rules.default.md +EDDIE @dungeon-master
+x 2026-11-30 Create starter campaigns (sunken-reliquary.md, the_holy_grail.md) in user-data/campaigns/ +EDDIE @content
+(A) 2026-11-30 Write skills/tabletop-rpg/ttrpg-lore-rag/scripts/session_loader.py to scan and load rules, campaigns, and lore +EDDIE @lore-rag
+(A) 2026-11-30 Write skills/tabletop-rpg/ttrpg-lore-rag/scripts/ingest_lore.py and query_lore.py using Ollama embeddings +EDDIE @lore-rag
+(A) 2026-11-30 Write skills/tabletop-rpg/ttrpg-lore-rag/SKILL.md +EDDIE @lore-rag
+(B) 2026-11-30 Create skills/tabletop-rpg/ttrpg-dungeon-master/references/literary-styles.md (10 fantasy subgenres + TTS sample turns) +EDDIE @dungeon-master
+(B) 2026-11-30 Create skills/tabletop-rpg/ttrpg-dungeon-master/references/dm-guardrails.md and templates/session-recap.md +EDDIE @dungeon-master
+(B) 2026-11-30 Write master skills/tabletop-rpg/ttrpg-dungeon-master/SKILL.md with Difficulty and GM Creativity dials +EDDIE @dungeon-master
+(C) 2026-11-30 Add sample lore file in user-data/lore/ and alternate ruleset in user-data/rules/ +EDDIE @content
+(C) 2026-11-30 Rename "user-data/campaigns/sunken-reliquary .md" to remove trailing space before .md +EDDIE @cleanup
+(C) 2026-11-30 Clean up root scratch files (Before generating or updating.txt, Hermes config changes.yaml, default-rules.md) +EDDIE @cleanup
+(D) 2026-11-30 Run python3 ~/EDDIE/scripts/validate_skills.py and execute end-to-end dry run in /tmp/eddie-smoke +EDDIE @testing

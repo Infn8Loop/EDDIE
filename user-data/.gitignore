@@ -1,0 +1,14 @@
+# TTRPG session files
+*.log
+*.jsonl
+cache/
+__pycache__/
+.venv/
+.env/
+
+# Ollama embeddings
+embeddings*.json
+.ollama/logs/
+
+# Obsidian exports (if any)
+obsidian_exports/
