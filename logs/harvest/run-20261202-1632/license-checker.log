@@ -1,0 +1,21 @@
+2026-12-02 — license check for run-20261202-1632
+
+Read seven candidates from link-farmer-output.json. All seven relevance scores meet the downstream threshold (>=0.65); relevance is not a legal clearance.
+
+Policy checks:
+- Open5e robots.txt: explanatory content-signal comments only; no operative disallow or actual content-signal directives found. SRD 5.2 page expressly states CC BY 4.0. Clear only for attributable SRD 5.2 content/records, not arbitrary Open5e/API data.
+- Homebrewery robots.txt: disallows /share/ for enumerated AI/LLM crawlers. Both candidate URLs are /share/ pages. Creator content lacks verified reuse license; platform MIT license is for the app, not brews. Reject both; do not proceed with AI ingestion/reuse absent creator permission and rights review.
+- itch.io robots.txt: candidate landing-page paths are not disallowed; download endpoints are disallowed. No candidate files downloaded. itch.io Terms give users use only as permitted through platform functionality, not blanket republishing/adaptation rights; rely on page-specific license and check third-party material.
+
+Verdicts:
+- APPROVED (conditional): Open5e SRD 5.2 — CC BY 4.0; attribute, link license, mark changes, verify source provenance and exclude third-party/differently licensed content.
+- REJECTED: Homebrewery Necromancer — no explicit creator license; AI crawler /share restriction applies to listed crawler classes; platform MIT does not license the brew.
+- REJECTED: Homebrewery Blood Hunter (Revised) — same /share restriction; fan-content notice is not a blanket reuse license; third-party art noted.
+- APPROVED (conditional): Amid Infinity — page expressly says written by glocke; CC BY-SA 4.0. Attribute/link/mark changes; share-alike adaptations; exclude ICRPG/other referenced system content and unverified assets. Page labels this version outdated.
+- APPROVED (conditional): Gratitude — text explicitly CC BY 4.0 and page permits adaptations/sales with attribution to Idlewild Games. Text only; exclude art, logos, layout, and Creator's Kit assets without separate clearance.
+- REJECTED: Chains of Gaelia — no explicit reuse license verified; free downloadable access is not a license; do not download/reuse absent permission.
+- FLAGGED / HOLD: TOTEMAI — CC BY-NC 4.0; proceed only after noncommercial downstream use is confirmed or additional commercial permission is obtained; attribution and asset review required.
+
+Counts: approved 3; flagged 1; rejected 3. Downstream cap is 10 lore files; only approved material within license scope is cleared, and flagged item remains held. Evidence URLs and per-candidate caveats are in license-checker-output.json.
+
+Process note: active profile returned no installed skills, so followed the task's explicit robots.txt, page-license, ToS-risk, and verdict requirements. Page-text review only; no product PDFs/files were downloaded or copied.

@@ -1,0 +1,15 @@
+# ── Add these blocks to ~/.hermes/config.yaml ──
+# (merge with your existing config — do not replace the whole file)
+
+kanban:
+  dispatch_in_gateway: true
+  dispatch_interval_seconds: 60
+  max_in_progress: 4           # matches Hermes multi-agent concurrency limit
+  failure_limit: 2             # auto-block a card after 2 consecutive failures
+  reconcile_orphans: true
+  review_dispatch: false       # human-only review (refinement agent handles it)
+
+# Triage model — cheap/fast is fine, it only reads task titles
+auxiliary:
+  kanban_decomposer: "nous/hermes-3-405b"
+  triage_specifier: "nous/hermes-3-405b"

@@ -1,0 +1,10 @@
+run_id=run-20261202-1642
+stage=link-farmer
+status=complete
+candidate_count=7
+eligible_by_relevance_threshold(0.65)=7
+domains=open5e.com,homebrewery.naturalcrit.com,itch.io
+genres=fantasy,dark-fantasy,horror,cosmic-horror
+method=Public web search and page-text review restricted to the requested domains; candidate URLs, license hints, genres, types, relevance estimates, and notes recorded in link-farmer-output.json.
+notes=Discovery-stage relevance estimates only. No candidate downloaded or copied. Page and platform terms, robots policy, individual source licenses, attribution, and third-party asset rights require downstream checker review; access or hosting is not treated as reuse permission.
+artifacts=link-farmer-output.json,link-farmer.log

@@ -1,0 +1,22 @@
+2026-12-02 | run-20261202-1632 | content-fetcher
+
+Policy: fetched only URLs whose license-checker verdict was approved. Requested genres: fantasy, dark-fantasy, horror, cosmic-horror. No product PDFs/files downloaded. No rejected or flagged URL was fetched.
+
+FETCHED /home/remote/EDDIE/logs/harvest/run-20261202-1632/fetched/open5e-srd-2024.md
+  URL: https://open5e.com/sources/srd-2024
+  Verdict: approved; discovery relevance 0.78
+  Result: landing page supplied metadata/license statement only, no SRD records. No lore excerpt copied; marked as non-substantive for downstream scoring. Scope condition: only verified SRD 5.2 material under CC BY 4.0, with attribution/modification notice; exclude third-party/differently licensed content.
+
+FETCHED /home/remote/EDDIE/logs/harvest/run-20261202-1632/fetched/amid-infinity.md
+  URL: https://glocke.itch.io/amid-infinity
+  Verdict: approved; discovery relevance 0.82
+  Result: paraphrased landing-page description only; no supplement file or assets fetched. Attribution to glocke and CC BY-SA 4.0 link included; adaptation marked and share-alike condition retained. Third-party system/inspiration text and assets excluded. Source notes page says this edition is outdated and a new version is WIP.
+
+FETCHED /home/remote/EDDIE/logs/harvest/run-20261202-1632/fetched/gratitude-a-horror-game.md
+  URL: https://alrine.itch.io/gratitude-a-horror-game
+  Verdict: approved; discovery relevance 0.84
+  Result: paraphrased text-only setting notes from landing page. Idlewild Games attribution and CC BY 4.0 link included; changes noted. Assets, layout, Creator's Kit, third-party inspiration material, and downloadable product files excluded.
+
+NOT FETCHED: all remaining candidates (3 rejected; 1 flagged pending noncommercial confirmation). Homebrewery /share pages were not accessed. The flagged TOTEMAI page was not accessed because its noncommercial condition remains unconfirmed.
+
+Verification: source pages were read using their approved landing-page URLs. Markdown outputs retain source URL, license/scope notes, attribution, and applicable restrictions.

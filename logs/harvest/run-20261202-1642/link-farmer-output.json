@@ -1,0 +1,86 @@
+{
+  "run_id": "run-20261202-1642",
+  "genre_filter": ["fantasy", "dark-fantasy", "horror", "cosmic-horror"],
+  "preferred_domains": ["open5e.com", "homebrewery.naturalcrit.com", "itch.io"],
+  "downstream_score_threshold": 0.65,
+  "maximum_generated_lore_files_downstream": 10,
+  "candidates": [
+    {
+      "url": "https://open5e.com/sources/srd-2024",
+      "title": "System Reference Document 5.2 (SRD 2024)",
+      "source_site": "open5e.com",
+      "genres": ["fantasy", "horror"],
+      "content_type": ["rules reference", "monster and spell reference"],
+      "license_hint": "Open5e source page explicitly states CC BY 4.0. Attribute appropriately and verify the provenance/scope of any individual records and assets before reuse.",
+      "relevance_score": 0.77,
+      "discovery_notes": "Open rules and monster/spell reference useful for fantasy and horror-oriented source material; not primarily a narrative setting book."
+    },
+    {
+      "url": "https://open5e.com/sources/ccdx",
+      "title": "Creature Codex",
+      "source_site": "open5e.com",
+      "genres": ["fantasy", "horror", "cosmic-horror"],
+      "content_type": ["bestiary", "monster lore", "creature reference"],
+      "license_hint": "Open5e search listing identifies the source as published under OGL 1.0a. Downstream should verify the applicable OGL text, designated open content, attribution, and any exclusions; Open5e hosting alone does not grant rights.",
+      "relevance_score": 0.75,
+      "discovery_notes": "Description highlights alien horrors, void giants, undead, demons, and other usable creature concepts; predominantly bestiary content rather than setting narrative."
+    },
+    {
+      "url": "https://homebrewery.naturalcrit.com/source/TvC2s4WgW",
+      "title": "Chardalyn Corruption Rules",
+      "source_site": "homebrewery.naturalcrit.com",
+      "genres": ["fantasy", "dark-fantasy", "horror"],
+      "content_type": ["homebrew rules", "corruption lore", "setting flavor", "adventure guidance"],
+      "license_hint": "No explicit license located in the page text reviewed. Treat as creator-owned unless the author states otherwise; Homebrewery platform terms do not establish a reuse license for user content or embedded art.",
+      "relevance_score": 0.72,
+      "discovery_notes": "Describes demonic crystal, madness, corruption, and Chardalyn Berserkers in an Icewind Dale context; useful horror flavor and plot inspiration, but check derivative-setting/IP concerns."
+    },
+    {
+      "url": "https://lithun.itch.io/the-hollowbough",
+      "title": "The Hollowbough",
+      "source_site": "itch.io",
+      "genres": ["fantasy", "dark-fantasy", "horror"],
+      "content_type": ["setting supplement", "region guide", "factions", "NPCs", "adventure hooks", "encounters"],
+      "license_hint": "No reuse license identified on the reviewed page. Paid PDF access is not a reuse license; seek permission before copying/adapting. Page marks text AI-assisted; verify third-party rights/assets separately.",
+      "relevance_score": 0.92,
+      "discovery_notes": "System-agnostic folk-horror fantasy setting with locations, named NPCs and secrets, factions, a starter adventure, saints, festivals, rumors, and encounter tables."
+    },
+    {
+      "url": "https://karrius.itch.io/beneath-a-cursed-moon",
+      "title": "Beneath a Cursed Moon",
+      "source_site": "itch.io",
+      "genres": ["fantasy", "dark-fantasy", "horror"],
+      "content_type": ["Gothic fantasy RPG", "monster compendium", "setting-design guidance", "playbooks"],
+      "license_hint": "No explicit reuse license located in the reviewed page text. Name-your-own-price/free access does not grant adaptation rights; verify rights for separately credited art and request permission for reuse.",
+      "relevance_score": 0.81,
+      "discovery_notes": "Gothic monster-hunter game with vampires, werewolves, undead, demons, fey, more than 50 monsters, and guidance for collaboratively designing a Gothic fantasy setting."
+    },
+    {
+      "url": "https://diceaveragerpg.itch.io/indigo-horizon",
+      "title": "Indigo Horizon",
+      "source_site": "itch.io",
+      "genres": ["fantasy", "cosmic-horror"],
+      "content_type": ["one-page adventure", "keyed dungeon", "monster reference", "scenario lore"],
+      "license_hint": "No explicit reuse license located on the reviewed page. Name-your-own-price access is not permission to reuse; verify rights and credits before adapting or reproducing material.",
+      "relevance_score": 0.76,
+      "discovery_notes": "Fantasy adventure with a magical catastrophe in which crystal overtakes flesh and gravity fails; explicitly lists cosmic horror as a content warning."
+    },
+    {
+      "url": "https://double-proficiency.itch.io/the-phantom-manor",
+      "title": "The Phantom Manor",
+      "source_site": "itch.io",
+      "genres": ["fantasy", "horror"],
+      "content_type": ["haunted-house adventure", "location lore", "ghosts", "mystery hooks"],
+      "license_hint": "No explicit reuse license located in the reviewed page text. Purchase/community-copy availability does not establish adaptation rights; verify creator and asset permissions.",
+      "relevance_score": 0.69,
+      "discovery_notes": "Fantasy-compatible gothic haunted-house scenario with ten rooms, thirteen ghosts, and a family mystery; page notes it is not inherently gory or especially unsettling."
+    }
+  ],
+  "discovery_method": "Public web search and page-text review, restricted to open5e.com, homebrewery.naturalcrit.com, and itch.io.",
+  "limitations": [
+    "Relevance scores are discovery-stage estimates, not downstream quality or license verdicts.",
+    "No candidate was downloaded or copied. License-checker review remains necessary, including robots.txt, page terms, platform terms, and applicable source licenses.",
+    "Free or paid access does not itself permit reuse; Homebrewery hosting does not establish rights to user-submitted content or embedded assets.",
+    "The maximum of ten is a downstream generated-lore-file cap, not a promise to generate a file for every candidate."
+  ]
+}
