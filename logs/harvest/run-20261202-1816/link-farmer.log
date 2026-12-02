@@ -1,0 +1,10 @@
+2026-12-02 | link-farmer | run-20261202-1816
+
+Status: candidate discovery complete; output written to link-farmer.json.
+Run directory: /home/remote/EDDIE/logs/harvest/run-20261202-1816/
+Discovery scope: horror TTRPG lore sources from the allowlist in ~/EDDIE/sites.txt (open5e.com, homebrewery.naturalcrit.com, itch.io).
+Result: 15 candidate landing-page URLs, all relevance scores >= 0.65; all domains checked against the allowlist; 15 is below the 20-file cap.
+Evidence: searched allowlisted domains and extracted direct landing-page text for candidates. JSON records source metadata, relevance reasons, and cautious license hints.
+License/fetch status: no source files were fetched. License status is not inferred from genre or hosting; downstream license checking is required where indicated. Some candidate pages are paid and/or limit reuse.
+Operator alert: supervisor reported the run directory absent during this run. Created the expected directory and wrote this log and link-farmer.json; both files were read back after writing.
+Handoff: candidate URLs and metadata are in link-farmer.json for license checking, fetching, and scoring.
