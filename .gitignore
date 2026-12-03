@@ -19,3 +19,6 @@ user-data/saves/*.save
 
 # OS-specific
 .DS_Store
+
+# Harvest run logs and artifacts
+/logs/harvest/

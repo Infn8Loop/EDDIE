@@ -1,3 +1,4 @@
+# This probably doesn't work
 model:
   provider: openai
   base_url: http://localhost:11434/v1
