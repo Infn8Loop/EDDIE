@@ -11,7 +11,10 @@ echo "---- Restarting Ollama ----"
 sudo systemctl daemon-reload
 sudo systemctl restart ollama
 
+echo "---- Setting Hermes to Default Profile ----"
 hermes profile use default
+echo "Writing EDDIE config to ~/.hermes/config.yaml"
+cp config.yaml ~/.hermes/config.yaml
 echo "---- Registering skills tap ----"
 hermes skills tap add /home/remote/EDDIE/skills/tabletop-rpg/
 
