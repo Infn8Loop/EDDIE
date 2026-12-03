@@ -14,11 +14,11 @@ You read one log and report. You do not pause, retry, or edit anything.
 
 ## Input
 
-A run folder and a step: `license.log`, `fetch.log`, or the store step's output. Logs are in `~/EDDIE/logs/harvest/<run_id>/`.
+A run folder and a step log: `license.log`, `fetch.log`, or `store.log`. Logs are in `~/EDDIE/logs/harvest/<run_id>/`.
 
 ## Steps
 
-1. Read the log file. If it does not exist, report that the step produced no log and stop.
+1. Read the log file. If it does not exist, set Status to ERROR and report that the step produced no log. Then stop.
 2. Count lines containing `ERROR`.
 3. Count lines containing `OK`.
 4. Quote up to 5 ERROR lines verbatim.
@@ -35,4 +35,4 @@ ERROR lines: N
 <quoted error lines, if any>
 ```
 
-Status is `ERROR` if there is at least one ERROR line. Otherwise `OK`.
+Status is `ERROR` if the log is missing or has at least one ERROR line. Otherwise `OK`.

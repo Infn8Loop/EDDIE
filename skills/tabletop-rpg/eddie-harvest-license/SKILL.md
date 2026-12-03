@@ -1,6 +1,6 @@
 ---
 name: eddie-harvest-license
-description: Records license and robots.txt facts for each URL in a run's input list. Does not decide approval; a human reviews the record and writes approved.txt.
+description: Records license and robots.txt facts for each URL in a run's input list, for the human review report. Does not block fetching.
 version: 2.0.0
 metadata:
   hermes:
@@ -10,11 +10,11 @@ metadata:
 
 # EDDIE Harvest — License Record
 
-You record facts. You do not judge them. A human decides what is approved.
+You record facts. You do not judge them.
 
 ## Input
 
-`<run_dir>/input-urls.txt` — one URL per line, written by the user. Only these URLs are processed.
+`<run_dir>/input-urls.txt` — one URL per line, written by the orchestrator. Only these URLs are processed.
 
 ## Steps (per URL)
 
@@ -31,13 +31,16 @@ Write `<run_dir>/license-record.json`, one object per URL:
 ```json
 {
   "url": "https://...",
-  "robots_disallow_match": "Disallow: /game/download/" | null,
+  "robots_disallow_match": null,
   "license_text": "verbatim notice or null",
   "license_source_url": "https://...",
   "checked_at": "<ISO timestamp>"
 }
 ```
 
+robots_disallow_match is the matching Disallow: line, or null if none matched.
+Write only license-record.json and license.log. Do not create any other files, and do not touch fetched/.
+If the page or robots.txt fails to load, record the fields you couldn't check as null, and log the error.
 Do not add a verdict, score, or recommendation field.
 
 ## Limits
@@ -52,4 +55,4 @@ Append one line per URL to `<run_dir>/license.log`: `ISO-time | URL | OK or ERRO
 
 ## Done
 
-Report: count of URLs recorded, count with `license_text: null`, count with a robots match. Then stop. Tell the user to review `license-record.json` and create `approved.txt` in the same run folder, listing the URLs they accept.
+Report: count of URLs recorded, count with license_text: null, and count with a robots match. Then stop. 

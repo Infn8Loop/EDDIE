@@ -1,6 +1,6 @@
 ---
 name: eddie-harvest-store
-description: Copies a run's fetched files and license record into user-data/harvest/<run_id>/ with a manifest. Does not score, validate, or ingest anything.
+description: Writes a manifest for a run's fetched files and review report. Does not copy, move, score, validate, or ingest anything.
 version: 2.0.0
 metadata:
   hermes:
@@ -10,22 +10,23 @@ metadata:
 
 # EDDIE Harvest — Store
 
-You move files. You do not judge them.
+You list files. You do not judge them.
 
 ## Input
 
-`<run_dir>/fetched/*.md`, `<run_dir>/license-record.json`, `<run_dir>/approved.txt`.
+`<run_dir>/fetched/*.md` and `<run_dir>/review-report.md`.
 
 ## Steps
 
-1. Create `user-data/harvest/<run_id>/`. Never write into `user-data/lore/`. Lore is only indexed by a human after review.
-2. Copy every file from `fetched/` into that folder unchanged.
-3. Copy `license-record.json` and `approved.txt` into that folder unchanged.
-4. Write `manifest.json` in that folder:
+1. Read the frontmatter of each file in `<run_dir>/fetched/`.
+2. Write `<run_dir>/manifest.json` listing each file, its `source_url`, and its `word_count`, plus a `stored_at` timestamp. Build it from the frontmatter only. Do not summarize or edit page text.
+3. Do not copy, move, or edit any files. Do not write to `user-data/`.
+
+Example manifest:
 
 ```json
 {
-  "run_id": "run-20261202-1900",
+  "run_id": "run-20261203-1345",
   "files": [
     {"file": "some-page.md", "source_url": "https://...", "word_count": 1842}
   ],
@@ -33,8 +34,6 @@ You move files. You do not judge them.
 }
 ```
 
-Build the manifest from the frontmatter of each file. Do not summarize or edit page text.
-
 ## Done
 
-Report the destination path and the file count. Then tell the user the next step is their own review, and that indexing is a separate manual command: `python3 skills/tabletop-rpg/ttrpg-lore-rag/scripts/ingest_lore.py`.
+Report the number of files listed in the manifest and the path to `review-report.md`. Then tell the user: review the files in `fetched/`, delete what you don't want, move the keepers into `user-data/lore/` with the `harvested-` prefix, and then run `python3 skills/tabletop-rpg/ttrpg-lore-rag/scripts/ingest_lore.py`.
