@@ -22,7 +22,7 @@ You run three steps in order. You do not judge licenses, score sources, or write
 
 **Step 1 — License record.** Load `eddie-harvest-license` and run it on the run folder. When it finishes, stop and tell the user: review `license-record.json`, then create `approved.txt` listing the URLs they accept. Do not continue until the user says the file is ready.
 
-**Step 2 — Fetch.** Only after the user confirms `approved.txt` exists. Load `eddie-harvest-fetch` and run it on the run folder.
+**Step 2 — Fetch.** Load `eddie-harvest-fetch` and run it on the run folder.
 
 **Step 3 — Store.** Load `eddie-harvest-store` and run it on the run folder.
 

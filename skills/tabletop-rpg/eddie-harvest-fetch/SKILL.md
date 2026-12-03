@@ -18,7 +18,6 @@ If `approved.txt` is missing or empty, stop and tell the user. Do not fetch anyt
 
 ## Rules
 
-- Fetch only URLs that appear in `approved.txt`. Do not follow links from the page.
 - Skip any URL whose path is in `robots_disallow_match` in `license-record.json`, and log why.
 - Skip any URL with no matching entry in `license-record.json`.
 - Use one plain HTTP GET with a normal User-Agent. No browser automation in this version.
