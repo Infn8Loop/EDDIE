@@ -1,0 +1,56 @@
+{
+  "run_id": "run-20261203-1345",
+  "role": "link-farmer",
+  "genre_filter": "fantasy",
+  "preferred_domains": ["open5e.com", "homebrewery.naturalcrit.com", "itch.io"],
+  "score_threshold": 0.65,
+  "max_files": 3,
+  "candidate_count": 3,
+  "scoring_note": "Relevance scores estimate fit to fantasy TTRPG lore discovery and confidence that the candidate landing page is a usable source; they are not license, quality, or file-safety determinations.",
+  "candidates": [
+    {
+      "title": "Ansticewood",
+      "url": "https://rplyla.itch.io/ansticewood",
+      "domain": "itch.io",
+      "creator": "Alex's Gaming Corner",
+      "content_type": "Fantasy agnostic microsetting",
+      "genres": ["fantasy", "folktale", "fairytale"],
+      "relevance_score": 0.98,
+      "evidence_summary": "Direct page text describes a forest setting in perpetual spring ruled by an Evil Queen, with persecuted faefolk, locations, setting lore, NPCs, and regional tables; page tags it Fantasy and tabletop RPG.",
+      "license_hint": "Page states Ansticewood is CC BY-SA 4.0. The 111 MB setting PDF is priced at $10 or more and was not accessed; downstream checker should establish the license scope for the relevant material and account for share-alike and attribution terms.",
+      "fetch_note": "Public landing-page text only; paid PDF not downloaded."
+    },
+    {
+      "title": "Tome of Beasts 2",
+      "url": "https://open5e.com/sources/tob2",
+      "domain": "open5e.com",
+      "creator": "Kobold Press (Open5e source listing)",
+      "content_type": "5e-compatible fantasy bestiary / monster lore",
+      "genres": ["fantasy", "monsters", "undead"],
+      "relevance_score": 0.84,
+      "evidence_summary": "Open5e source page describes 400 fantasy-adventure monsters, including angelic enforcers, sasquatch, psychic vampires, and zombie dragons; it identifies Kobold Press as publisher.",
+      "license_hint": "Open5e page labels the source OPEN GAME LICENSE Version 1.0a (OGL-10A). Downstream checker should verify the license's applicability and scope for any individual content record, plus required notices/attribution.",
+      "fetch_note": "Source landing page only; no monster record or book file fetched."
+    },
+    {
+      "title": "Guilds Town: the Cult War v1.1",
+      "url": "https://homebrewery.naturalcrit.com/source/Hyt_UjWsg",
+      "domain": "homebrewery.naturalcrit.com",
+      "creator": "Credited as /u/mrvalor",
+      "content_type": "5e fantasy city setting and campaign supplement",
+      "genres": ["fantasy", "urban fantasy", "cult intrigue", "dark fantasy"],
+      "relevance_score": 0.87,
+      "evidence_summary": "Direct page text presents an original city in the realm of Shrave, ruled by a green dragon, with dwarven history, city factions and cult conflict, NPCs, storylines, hooks, events, and quests.",
+      "license_hint": "No explicit reuse license was found in the extracted page text. It assumes D&D 5e and references external maps/art and other sources; downstream checker should review rights, third-party material, and asset provenance before any reuse.",
+      "fetch_note": "Public source text inspected for discovery; no separate files downloaded."
+    }
+  ],
+  "verification": {
+    "candidate_count_below_limit": false,
+    "candidate_count_within_limit": true,
+    "all_scores_at_or_above_threshold": true,
+    "all_domains_on_allowlist": true,
+    "discovery_method": "Web search across all three allowlisted domains followed by extraction of candidate landing-page text; no source files downloaded.",
+    "license_status": "Only preliminary page-level license hints are recorded; no final license approval was made."
+  }
+}

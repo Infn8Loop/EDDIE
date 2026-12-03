@@ -1,0 +1,8 @@
+run-20261202-1841 content fetch log
+Read link-farmer-output.json and license-checker-output.json before fetching.
+Fetched only six exact candidate project-page URLs with approved_for_fetching=true.
+Requests were sequential on itch.io with 2.1 seconds between navigations; no downloads or assets were accessed.
+Saved scoped public-page excerpts under fetched/ with source, license, scope, attribution, and SHA-256 metadata.
+No Open5e record fetched: checker requires record-level CC BY 4.0 metadata verification and did not identify an exact qualifying record.
+No held candidates, PDFs, art, Product Identity, bulk corpus, or model-training material fetched.
+Files written: fetched/the-dungeon-guardian-rpg.md, fetched/rlyeh.md, fetched/the-lurking-fear.md, fetched/wendigo.md, fetched/a-thousand-words-to-die.md, fetched/exhibit.md, fetch-metadata.json, content-fetcher.log

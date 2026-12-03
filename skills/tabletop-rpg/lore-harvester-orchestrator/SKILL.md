@@ -18,6 +18,7 @@ You are the orchestrator for EDDIE's lore harvesting pipeline. Your job is to de
 - Use `kanban_create` with explicit `--parent` links so the dispatcher serializes correctly.
 - Use `delegate_task` only for small one-shot reasoning that doesn't need an audit trail.
 - If no specialist profile fits a subtask, ask the user rather than doing it yourself.
+- Pass `HERMES_TENANT=lore-harvest` on every `kanban_create` call to namespace the run.
 
 ## Pipeline Task Graph
 
@@ -39,14 +40,28 @@ Each harvest run follows this dependency chain:
 
 Log Supervisor is always-on. Create it first with no parent so it starts immediately.
 
+## Critical Pitfalls
+
+- **Do not create parallel tasks with non-existent parents** — `kanban_create` fails if parent task IDs don't exist. Create root tasks first, then link children after.
+- **Apply user settings BEFORE creating any cards** — genre filter, scoring thresholds, and max file limits must be confirmed first. User preferences override the skill defaults.
+- **Always read `/home/remote/EDDIE/sites.txt` for source allowlist when present** — skipping it causes unexpected behavior; use explicit allowlist only if user overrides.
+
+## Card Creation Sequence
+
+When multiple task types are needed (e.g., scraping + fetching):
+
+1. Create the ROOT task (no parent) that triggers upstream data gathering
+2. After root completes or is ready, create dependent tasks with explicit parent IDs
+3. Never assume parallelism without verified parents — create sequentially if parent existence is uncertain
+
 ## Startup Sequence
 
 1. Run `hermes kanban stats` to confirm the board is healthy.
-2. Ask the user for:
-   - **Genre filter** (e.g. "horror, sci-fi, fantasy" — passed to link-farmer and scorer)
-   - **Source allowlist** (optional — specific sites to prefer)
-   - **Score threshold** (default 0.65)
-   - **Max files to generate** (default 10 per run)
+2. **Ask user for settings first**:
+   - Genre filter (e.g. "horror, sci-fi, fantasy")
+   - Score threshold (default 0.65)
+   - Max files to generate (default 10 per run)
+   - Source allowlist (optional — specific sites to prefer)
 3. Show the full task graph with assignees.
 4. On approval, create cards in dependency order.
 

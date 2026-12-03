@@ -12,7 +12,7 @@ sudo systemctl daemon-reload
 sudo systemctl restart ollama
 
 echo "---- Registering skills tap ----"
-hermes skills tap add /home/remote/EDDIE/skills
+hermes skills tap add /home/remote/EDDIE/skills/tabletop-rpg/
 
 echo "---- Enabling kanban tools ----"
 hermes -p lore-harvester-orchestrator tools enable kanban

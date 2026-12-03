@@ -1,0 +1,33 @@
+Run: run-20261202-1841
+Role: license-checker
+Checked: 2026-12-02
+
+Reviewed all 13 candidates against project-specific license notices, platform terms, and robots.txt. No lore pages beyond license-relevant visible text were reviewed, and no candidate PDF, product file, or source record was downloaded.
+
+Decision: 7 approved within narrow scopes; 6 held for human review. No full products/assets are approved.
+
+Approved (only explicitly licensed textual scope; keep to public page/source text, not itch download files):
+- The Dungeon Guardian RPG — page identifies its SRD as CC BY 4.0. Attribution required. Project page only; itch robots disallows /game/download/.
+- R'lyeh — explicitly CC BY 4.0 and intended to be hacked; underlying DURF page also states CC BY 4.0. Attribute both as applicable. Project page only; no zine or assets.
+- The Lurking Fear — author's devlog explicitly grants CC BY 4.0 reuse with attribution. Exclude artwork and downloadable products; later author note reports earlier AI-generated background textures/symbol were removed.
+- Wendigo — page says Wendigo and its Heroic Tales basis are CC BY 4.0. Attribute David Garrett/Heroic Tales as applicable. Page text only.
+- A Thousand Words To Die — page explicitly states CC BY 4.0 and permits hacks. Attribute Zach Havenlok/Tales From The Unknown. Page text only.
+- Exhibit — page states CC BY 4.0 for the game; Firelights system is also CC BY 4.0. Approve original text only; exclude separately credited photos/art/mock-up assets.
+- System Reference Document 5.1 — Open5e source listing and document metadata identify CC BY 4.0 and OGL 1.0a. Use CC BY route only for relevant individual text/records, verify each record's metadata and required SRD attribution; no bulk corpus, artwork, Product Identity, PDF, or OGL-only content.
+
+Held for human review:
+- Final Babes — page states CC BY-SA 4.0 and identifies Lasers & Feelings as upstream (John Harper's current page/devlog says CC BY 4.0). Resolve share-alike obligations/downstream license compatibility first.
+- The Simulacrum — full text stated as CC BY-SA 4.0; resolve share-alike obligations/downstream licensing first.
+- Veilsworn — CC BY 4.0 statement but a WIP hack/mod of Ironsworn/Starforged; clarify upstream-material boundaries.
+- Creature Codex — Open5e states OGL 1.0a; manually verify each candidate record is Open Game Content and determine required notices/exclusions before fetching. No Product Identity, artwork, or book files presumed licensed.
+- The Four Fell Knights — no author reuse license found; also references third-party Epic Monster rules.
+- Chardalyn Corruption Rules — no author reuse license found; setting/rulebook material scope unresolved.
+
+Platform review:
+- itch.io robots.txt allows ordinary project-page URLs but disallows /game/download/, /bundle/download/, /search, /checkout/, /embed/, and related routes. Terms §4 gives users only use permitted through platform functionality and does not itself authorize external copying/reuse. Explicit page license is the basis for each approval.
+- Homebrewery generic robots rule disallows /edit/; named AI crawler group additionally disallows /share/, /download/, /print/, /edit/. /source/ is not listed among these disallowed paths. Homebrewery's MIT license applies to its software, not authored documents.
+- Open5e legal page lists CC BY 4.0 and OGL 1.0a. Retrieved robots.txt content-signal text provided no explicit positive ai-input/ai-train grant or listed disallow directive in the extracted content; absence is not permission. Source-specific license governs.
+
+Files written:
+- /home/remote/EDDIE/logs/harvest/run-20261202-1841/license-checker-output.json
+- /home/remote/EDDIE/logs/harvest/run-20261202-1841/license-checker.log

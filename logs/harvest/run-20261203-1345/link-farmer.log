@@ -1,0 +1,9 @@
+2026-12-03 | link-farmer | run-20261203-1345
+
+Status: fantasy candidate discovery complete; output saved to link-farmer-output.json.
+Run directory: /home/remote/EDDIE/logs/harvest/run-20261203-1345/
+Discovery scope: allowlisted sources on open5e.com, homebrewery.naturalcrit.com, and itch.io.
+Result: 3 candidate URLs, one from each allowlisted domain; every relevance score is >= 0.65; all domains are allowlisted; candidate count meets the 3-file cap.
+Evidence: searched open web results and extracted candidate landing-page text. No source files were downloaded.
+License/fetch status: Ansticewood page states CC BY-SA 4.0 but its paid PDF was not accessed; Open5e Tome of Beasts 2 page lists OGL 1.0a; Guilds Town page has no explicit reuse license identified and references outside assets/material. These are hints only; no final license approval was made.
+Handoff: candidate metadata, relevance scores, and cautious license hints are in link-farmer-output.json for downstream license review.

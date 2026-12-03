@@ -1,0 +1,9 @@
+2026-12-03 | license-checker | run-20261203-1345
+
+Status: fantasy license review complete; output saved to license-checker-output.json.
+Run directory: /home/remote/EDDIE/logs/harvest/run-20261203-1345/
+Upstream source: link-farmer-output.json (3 candidates; scores 0.98, 0.84, 0.87; threshold 0.65; max files 3).
+Result: 1 approved with conditions (Tome of Beasts 2, relevance 0.84); 2 held for human review (Ansticewood, relevance 0.98; Guilds Town: the Cult War v1.1, relevance 0.87).
+Tome of Beasts 2 approval is restricted to relevant, per-record verified OGL-authorized Open Game Content records through the Open5e API. Require OGL text/notices, exclude Product Identity, art, sourcebook/PDF and bulk corpus; no model-training approval.
+Ansticewood is explicitly CC BY-SA 4.0, but downstream ShareAlike compatibility is unresolved and the paid PDF download route is disallowed by itch.io robots; do not fetch it. Guilds Town has no confirmed author reuse license; Homebrewery's MIT license covers software only, and linked assets/third-party content are unresolved.
+No source files or product records were downloaded. Candidate URLs, relevance scores, verdicts, scope, and conditions are recorded in the JSON for the next stage.

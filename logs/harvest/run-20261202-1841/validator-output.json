@@ -1,0 +1,23 @@
+{
+  "run_id": "run-20261202-1841",
+  "genre_filter": "horror",
+  "score_threshold": 0.65,
+  "maximum_output_files": 100,
+  "manifest_file_count": 0,
+  "validated_count": 0,
+  "approved_count": 0,
+  "dropped_count": 0,
+  "retry_count": 0,
+  "results": [],
+  "verification": {
+    "manifest_confirmed_empty": true,
+    "manifest_path": "/home/remote/EDDIE/logs/harvest/run-20261202-1841/generator-output.json",
+    "source_scorer_handoff_confirmed_empty": true,
+    "no_content_available_for_format_word_count_or_verbatim_checks": true,
+    "no_run_specific_generated_files_found": true,
+    "generated_content_roots_checked": [
+      "/home/remote/EDDIE/user-data/lore/",
+      "/home/remote/EDDIE/user-data/campaigns/"
+    ]
+  }
+}

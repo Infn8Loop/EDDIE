@@ -1,0 +1,16 @@
+Run: run-20261203-1345
+Genre filter: fantasy
+Score threshold: 0.65
+Maximum output files: 3
+
+Read generator-output.json and confirmed files_written is empty and lore_files_written/campaign_files_written are both 0. Cross-checked source-scorer-output.json: generator_handoff.shortlist is empty (0 approved, 1 dropped); the sole source, A-mi-kuk, scored 0.535 below threshold. No source-backed lore files were generated, so file-level source comparison (<5% difference), format, word-count, or overlap checks were not applicable; no retries were needed.
+
+Searched generated lore and campaign roots for run-specific filenames and run ID references; none found:
+- /home/remote/EDDIE/user-data/lore/
+- /home/remote/EDDIE/user-data/campaigns/
+
+Validated: 0
+Approved: 0
+Dropped: 0 generated files (the one scorer candidate was dropped upstream for not reaching threshold)
+Retries: 0
+Validator result: no generated files to validate; no unexpected run-specific lore or campaign files found.

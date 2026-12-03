@@ -1,0 +1,7 @@
+Run: run-20261202-1816
+Genre: horror
+Score threshold: 0.65
+Manifest: generator-output.json (files_written is empty; maximum_output_files=100)
+Validation: zero generated files; no per-file overlap or lore-format checks were applicable.
+Counts: validated=0, approved=0, dropped=0, retry=0.
+Checked for run-specific generated files under user-data/lore and user-data/campaigns; none found. No rejected files required re-queue.

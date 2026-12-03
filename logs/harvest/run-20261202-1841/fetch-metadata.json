@@ -1,0 +1,95 @@
+{
+  "run_id": "run-20261202-1841",
+  "fetched_at_utc": "2026-12-02T23:51:51.329946+00:00",
+  "items_fetched": 6,
+  "items": [
+    {
+      "title": "The Dungeon Guardian RPG",
+      "source_url": "https://sociedadeguarastudios.itch.io/the-dungeon-guard-rpg",
+      "creator": "SociedadeGuaraStudios",
+      "license": "CC BY 4.0",
+      "approved_by_checker": true,
+      "approved_scope": "Public project-page text describing the SRD only; exclude PDF and assets.",
+      "attribution_conditions": "Credit SociedadeGuaraStudios, link CC BY 4.0, indicate changes, do not imply endorsement.",
+      "retrieval": "public project-page text only; excerpt ends before download/product details, devlogs, and comments",
+      "file": "fetched/the-dungeon-guardian-rpg.md",
+      "sha256": "01b2a399f13c7485b286d41f9cda0535d44a3ed438332c8f86471760c6fc0f95",
+      "characters": 1965
+    },
+    {
+      "title": "R'lyeh",
+      "source_url": "https://acosmiczine.itch.io/rlyeh",
+      "creator": "Another Cosmic Zine / Lucas C Canhetti",
+      "license": "CC BY 4.0",
+      "approved_by_checker": true,
+      "approved_scope": "Public project-page text only; exclude zine, character sheets, assets, and third-party materials not covered.",
+      "attribution_conditions": "Attribute R'lyeh and applicable DURF material; link CC BY 4.0 and mark changes.",
+      "retrieval": "public project-page text only; excerpt ends before download/product details, devlogs, and comments",
+      "file": "fetched/rlyeh.md",
+      "sha256": "549c69230621a30843469bbbe3a25db932be0396c3f10a2f25e2b5bb9f6ebfb2",
+      "characters": 994
+    },
+    {
+      "title": "The Lurking Fear",
+      "source_url": "https://lymetime.itch.io/lurkingfear",
+      "creator": "Lyme Brackish",
+      "license": "CC BY 4.0",
+      "approved_by_checker": true,
+      "approved_scope": "Public project-page text only; exclude PDFs, character sheets, artwork and other files.",
+      "attribution_conditions": "Credit Lyme Brackish, link CC BY 4.0, indicate changes.",
+      "retrieval": "public project-page text only; excerpt ends before download/product details, devlogs, and comments",
+      "file": "fetched/the-lurking-fear.md",
+      "sha256": "0b60a55e5d53debfe5d0fc754bb932178fa2a01a9b2f07e4b39a7ad49fd14672",
+      "characters": 812
+    },
+    {
+      "title": "Wendigo",
+      "source_url": "https://carpedavid.itch.io/wendigo",
+      "creator": "David Garrett",
+      "license": "CC BY 4.0",
+      "approved_by_checker": true,
+      "approved_scope": "Public project-page text only; exclude product files and assets.",
+      "attribution_conditions": "Attribute David Garrett and Heroic Tales as applicable; link CC BY 4.0 and indicate changes.",
+      "retrieval": "public project-page text only; excerpt ends before download/product details, devlogs, and comments",
+      "file": "fetched/wendigo.md",
+      "sha256": "c9a2711715fc06516e9f3c034c657c826cfb7432c6f61fb596d275855fd40951",
+      "characters": 1779
+    },
+    {
+      "title": "A Thousand Words To Die",
+      "source_url": "https://tales-from-the-unknown.itch.io/a-thousand-words-to-die",
+      "creator": "Tales From The Unknown / Zach Havenlok",
+      "license": "CC BY 4.0",
+      "approved_by_checker": true,
+      "approved_scope": "Public project-page text only; exclude product files and assets.",
+      "attribution_conditions": "Attribute Tales From The Unknown / Zach Havenlok, link CC BY 4.0, indicate changes.",
+      "retrieval": "public project-page text only; excerpt ends before download/product details, devlogs, and comments",
+      "file": "fetched/a-thousand-words-to-die.md",
+      "sha256": "1c737fa3a94469bb95008ff37e77a13b675fa49629d01f385d318816f29fcc55",
+      "characters": 1966
+    },
+    {
+      "title": "Exhibit",
+      "source_url": "https://domergue.itch.io/exhibit",
+      "creator": "Clément Domergue",
+      "license": "CC BY 4.0",
+      "approved_by_checker": true,
+      "approved_scope": "Public page text and original game text only; exclude credited photographs, artwork, mock-ups, and separately owned media.",
+      "attribution_conditions": "Attribute Clément Domergue and Firelights as applicable; respect third-party asset credits, link CC BY 4.0, indicate changes.",
+      "retrieval": "public project-page text only; excerpt ends before download/product details, devlogs, and comments",
+      "file": "fetched/exhibit.md",
+      "sha256": "2c5d3acf2d73f92548ba7edf91dd8e9fe4ea18ae326f4cbf2832c0db34150056",
+      "characters": 987
+    }
+  ],
+  "not_fetched": [
+    {
+      "title": "System Reference Document 5.1",
+      "reason": "Checker approves only relevant individual records after per-record CC BY 4.0 metadata verification; no exact qualifying record IDs were marked approved in the checker output, so no record was fetched."
+    }
+  ],
+  "exclusions": [
+    "all held sources",
+    "all product downloads, PDFs, art/assets, Product Identity, bulk corpora, and model-training material"
+  ]
+}

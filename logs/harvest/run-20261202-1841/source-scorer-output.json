@@ -1,0 +1,157 @@
+{
+  "run_id": "run-20261202-1841",
+  "genre_filter": "horror",
+  "threshold": 0.65,
+  "max_generation_files": 100,
+  "scored": [
+    {
+      "file": "fetched/the-dungeon-guardian-rpg.md",
+      "source_url": "https://sociedadeguarastudios.itch.io/the-dungeon-guard-rpg",
+      "title": "The Dungeon Guardian RPG",
+      "creator": "SociedadeGuaraStudios",
+      "license_status": "approved_with_conditions",
+      "license": "CC BY 4.0",
+      "license_scope": "Public project-page text describing the SRD only; exclude PDF and assets. Attribute SociedadeGuaraStudios, link CC BY 4.0, indicate changes, and do not imply endorsement.",
+      "scores": {
+        "lore_density": 0.45,
+        "genre_match": 0.95,
+        "uniqueness": 0.5
+      },
+      "score_evidence": {
+        "lore_density": "The excerpt establishes a dark refuge, human-mimicking infiltrators, and named events, but most of the detail describes interrogation, checks, base management, and game procedures.",
+        "genre_match": "Strong horror fit through the dark last-refuge premise, creatures mimicking people, infiltration, and explicitly psychological suspense.",
+        "uniqueness": "EDDIE lore-index query top similarity 0.6275; rubric maps 0.4–0.7 to 0.5 uniqueness."
+      },
+      "final_score": 0.6375,
+      "verdict": "dropped",
+      "drop_reason": "Below the 0.65 threshold; strong horror premise, but page excerpt is comparatively mechanics-focused and has moderate index overlap."
+    },
+    {
+      "file": "fetched/wendigo.md",
+      "source_url": "https://carpedavid.itch.io/wendigo",
+      "title": "Wendigo",
+      "creator": "David Garrett",
+      "license_status": "approved_with_conditions",
+      "license": "CC BY 4.0",
+      "license_scope": "Public project-page text only; exclude product files and assets. Attribute David Garrett and Heroic Tales as applicable, link CC BY 4.0, and indicate changes.",
+      "scores": {
+        "lore_density": 0.35,
+        "genre_match": 1.0,
+        "uniqueness": 0.5
+      },
+      "score_evidence": {
+        "lore_density": "The excerpt provides a vivid woods-flight premise and emotional stakes, but no substantial named setting, history, factions, or mythology; much of the remaining text is play/material description.",
+        "genre_match": "Explicitly described as a solo horror TTRPG centered on terror, an unknown presence, and a character fleeing through an unforgiving environment.",
+        "uniqueness": "EDDIE lore-index query top similarity 0.5846; rubric maps 0.4–0.7 to 0.5 uniqueness."
+      },
+      "final_score": 0.615,
+      "verdict": "dropped",
+      "drop_reason": "Below the 0.65 threshold; horror alignment is exact, but the fetched page excerpt contains limited world lore."
+    },
+    {
+      "file": "fetched/a-thousand-words-to-die.md",
+      "source_url": "https://tales-from-the-unknown.itch.io/a-thousand-words-to-die",
+      "title": "A Thousand Words To Die",
+      "creator": "Tales From The Unknown / Zach Havenlok",
+      "license_status": "approved_with_conditions",
+      "license": "CC BY 4.0",
+      "license_scope": "Public project-page text only; exclude product files and assets. Attribute Tales From The Unknown / Zach Havenlok, link CC BY 4.0, and indicate changes.",
+      "scores": {
+        "lore_density": 0.3,
+        "genre_match": 1.0,
+        "uniqueness": 0.5
+      },
+      "score_evidence": {
+        "lore_density": "A compelling supernatural author-and-deal premise is present, but the excerpt primarily summarizes the card/word-count procedure and offers little broader setting lore.",
+        "genre_match": "Explicitly labeled a solo horror TTRPG with a sinister deal, unsettling atmosphere, and horrors becoming real.",
+        "uniqueness": "EDDIE lore-index query top similarity 0.5094; rubric maps 0.4–0.7 to 0.5 uniqueness."
+      },
+      "final_score": 0.595,
+      "verdict": "dropped",
+      "drop_reason": "Below the 0.65 threshold; horror premise is strong, but lore density is limited in the approved excerpt."
+    },
+    {
+      "file": "fetched/exhibit.md",
+      "source_url": "https://domergue.itch.io/exhibit",
+      "title": "Exhibit",
+      "creator": "Clément Domergue",
+      "license_status": "approved_with_conditions",
+      "license": "CC BY 4.0",
+      "license_scope": "Public page text and original game text only; exclude credited photographs, artwork, mock-ups, and separately owned media. Attribute Clément Domergue and Firelights as applicable, respect third-party asset credits, link CC BY 4.0, and indicate changes.",
+      "scores": {
+        "lore_density": 0.35,
+        "genre_match": 0.75,
+        "uniqueness": 0.5
+      },
+      "score_evidence": {
+        "lore_density": "The excerpt gives a specific creepy art-gallery murder setup and psychological unease, but little setting detail beyond that premise; much of the rest is system and credit information.",
+        "genre_match": "Adjacent horror/thriller match: murder, creepy artwork, unease, and dread are explicit, though the page labels it a detective TTRPG and journaling thriller rather than horror.",
+        "uniqueness": "EDDIE lore-index query top similarity 0.5531; rubric maps 0.4–0.7 to 0.5 uniqueness."
+      },
+      "final_score": 0.5275,
+      "verdict": "dropped",
+      "drop_reason": "Below the 0.65 threshold; the source is horror-adjacent and its excerpt contains limited worldbuilding."
+    },
+    {
+      "file": "fetched/the-lurking-fear.md",
+      "source_url": "https://lymetime.itch.io/lurkingfear",
+      "title": "The Lurking Fear",
+      "creator": "Lyme Brackish",
+      "license_status": "approved_with_conditions",
+      "license": "CC BY 4.0",
+      "license_scope": "Public project-page text only; exclude PDFs, character sheets, artwork, and other files. Credit Lyme Brackish, link CC BY 4.0, and indicate changes.",
+      "scores": {
+        "lore_density": 0.1,
+        "genre_match": 1.0,
+        "uniqueness": 0.5
+      },
+      "score_evidence": {
+        "lore_density": "The excerpt is a short description of an investigative horror game and recommendations; it contains virtually no setting, mythology, faction, or narrative worldbuilding.",
+        "genre_match": "Explicitly described as investigative horror and intended for horror adventures.",
+        "uniqueness": "EDDIE lore-index query top similarity 0.5885; rubric maps 0.4–0.7 to 0.5 uniqueness."
+      },
+      "final_score": 0.515,
+      "verdict": "dropped",
+      "drop_reason": "Below the 0.65 threshold; exact genre fit does not offset the very low lore density of the page excerpt."
+    },
+    {
+      "file": "fetched/rlyeh.md",
+      "source_url": "https://acosmiczine.itch.io/rlyeh",
+      "title": "R'lyeh",
+      "creator": "Another Cosmic Zine / Lucas C Canhetti",
+      "license_status": "approved_with_conditions",
+      "license": "CC BY 4.0",
+      "license_scope": "Public project-page text only; exclude zine, character sheets, assets, and third-party materials not covered. Attribute R'lyeh and applicable DURF material, link CC BY 4.0, and mark changes.",
+      "scores": {
+        "lore_density": 0.05,
+        "genre_match": 1.0,
+        "uniqueness": 0.5
+      },
+      "score_evidence": {
+        "lore_density": "The fetched excerpt describes a ruleset, genre themes, safety guidance, and license/credits, without substantive setting lore or narrative content.",
+        "genre_match": "Explicitly designed for tabletop scenarios of horror, investigation, mystery, and madness.",
+        "uniqueness": "EDDIE lore-index query top similarity 0.6115; rubric maps 0.4–0.7 to 0.5 uniqueness."
+      },
+      "final_score": 0.495,
+      "verdict": "dropped",
+      "drop_reason": "Below the 0.65 threshold; exact genre fit, but the approved page excerpt has negligible lore density."
+    }
+  ],
+  "approved_count": 0,
+  "dropped_count": 6,
+  "generator_handoff": {
+    "shortlist": [],
+    "shortlist_count": 0,
+    "reason": "No approved fetched page-text excerpt reached the 0.65 threshold. Generate no files from this run.",
+    "license_reminder": "All six scored entries were approved only within the page-text scopes recorded above. No product PDFs, downloads, images/assets, or held sources were scored or approved for use."
+  },
+  "verification": {
+    "fetched_files_scored": 6,
+    "matches_fetch_metadata": true,
+    "all_sources_are_license_checker_approved": true,
+    "held_candidates_excluded": true,
+    "unapproved_open5e_records_excluded": true,
+    "eddie_index_queries": 6,
+    "formula": "final = lore_density*0.4 + genre_match*0.35 + uniqueness*0.25"
+  }
+}

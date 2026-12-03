@@ -1,0 +1,38 @@
+{
+  "run_id": "run-20261203-1345",
+  "role": "content-fetcher",
+  "fetched_at": "2026-12-03",
+  "source_file_count": 1,
+  "max_source_files": 3,
+  "sources": [
+    {
+      "title": "A-mi-kuk",
+      "record_key": "tob2_a-mi-kuk",
+      "document_key": "tob2",
+      "document_name": "Tome of Beasts 2",
+      "publisher": "Kobold Press",
+      "relevance_score": 0.84,
+      "checker_verdict": "approved_with_conditions",
+      "license": "Open Game License v1.0a (OGL-10A), per license-checker verification of the Open5e source and v2 document metadata",
+      "source_page": "https://open5e.com/sources/tob2",
+      "fetched_url": "https://api.open5e.com/v2/creatures/tob2_a-mi-kuk/?format=json",
+      "local_file": "fetched/tob2_a-mi-kuk.json",
+      "sha256": "51510d54755b6ef876f8579385bb3fe48ac5865bd11640f92adb916a3499b44c",
+      "scope_check": "The individual record identifies document.key=tob2 and document.name=Tome of Beasts 2. Only this relevant creature record was retrieved; no PDF, artwork, Product Identity, or bulk corpus was fetched.",
+      "license_conditions": [
+        "Any distribution of Open Game Content must include the OGL 1.0a text, required Section 15 notices, and clear identification of OGC.",
+        "Use only within the OGL grant; exclude Product Identity and do not imply publisher endorsement.",
+        "Not approved for model training, corpus redistribution, or uses outside the OGL.",
+        "The exact Section 15 notice text is not included in this fetch; obtain and verify it before any distribution."
+      ]
+    }
+  ],
+  "verification": {
+    "record_key_and_document_key_checked": true,
+    "approved_url_and_scope_followed": true,
+    "source_file_count_within_maximum": true,
+    "score_preserved_for_source_scorer": true,
+    "checksum_recorded": true,
+    "held_candidates_not_fetched": true
+  }
+}

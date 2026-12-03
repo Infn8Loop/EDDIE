@@ -1,0 +1,11 @@
+2026-12-02 — Fetch run run-20261202-1816
+
+Reviewed link-farmer candidate list and license-checker verdicts. Only the two Open5e candidates explicitly approved with conditions were considered; the other 13 held candidates were not fetched.
+
+Fetched two selected individual Open Game Content records through the approved Open5e v2 API scope:
+- Creature Codex: Hierophant Lich (`ccdx_hierophant-lich`)
+- Tome of Beasts 2: Psychic Vampire (`tob2_psychic-vampire`)
+
+Saved JSON API records under `fetched/`; both responses were validated with `python3 -m json.tool`. Record/document keys were checked against the API response. Total downloaded source files: 2 (under the 20-record/file limit). No sourcebook PDFs, artwork, Product Identity, itch.io or Homebrewery material, bulk records, or model-training material fetched.
+
+License restrictions remain in force. For any distribution, include the OGL-1.0a text, required Section 15 notices, and clear OGC identification. The API records do not contain complete Section 15 notices; verify those from the licensed source before distribution. Fetch metadata and checksums: `fetch-metadata.json`.

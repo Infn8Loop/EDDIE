@@ -1,0 +1,56 @@
+run_id=run-20261202-1841
+filter=horror threshold=0.65 generation_output_ceiling=100
+license-checker scope enforced: scored only the six fetched files listed in fetch-metadata.json; each maps to an approved checker entry. Held sources and unverified Open5e records excluded.
+EDDIE lore-index: query_lore.py, nomic-embed-text, top-k=1; uniqueness rubric: top score <0.4 => 1.0; 0.4–0.7 => 0.5; >0.7 => 0.1.
+formula=final=(lore_density*0.4)+(genre_match*0.35)+(uniqueness*0.25)
+
+1. The Dungeon Guardian RPG
+file=fetched/the-dungeon-guardian-rpg.md
+index_query_top_score=0.6275 => uniqueness=0.50
+lore_density=0.45 genre_match=0.95 uniqueness=0.50
+final=(0.45*0.4)+(0.95*0.35)+(0.50*0.25)=0.6375 verdict=dropped
+reason=Dark refuge, human-mimicking infiltrators and named events provide some setting premise, but the excerpt is largely mechanics and procedures; below threshold.
+license=approved_with_conditions, CC BY 4.0 page text describing the SRD only; exclude PDF/assets. Attribute SociedadeGuaraStudios, link license, indicate changes, do not imply endorsement.
+
+2. Wendigo
+file=fetched/wendigo.md
+index_query_top_score=0.5846 => uniqueness=0.50
+lore_density=0.35 genre_match=1.00 uniqueness=0.50
+final=(0.35*0.4)+(1.00*0.35)+(0.50*0.25)=0.6150 verdict=dropped
+reason=Exact horror fit and evocative woods-flight premise, but limited named setting/world lore in the approved page excerpt.
+license=approved_with_conditions, CC BY 4.0 page text only; exclude product files/assets. Attribute David Garrett and Heroic Tales as applicable, link license, indicate changes.
+
+3. A Thousand Words To Die
+file=fetched/a-thousand-words-to-die.md
+index_query_top_score=0.5094 => uniqueness=0.50
+lore_density=0.30 genre_match=1.00 uniqueness=0.50
+final=(0.30*0.4)+(1.00*0.35)+(0.50*0.25)=0.5950 verdict=dropped
+reason=Strong supernatural horror premise, but approved excerpt is mainly a game-mechanics summary and contains limited broader setting lore.
+license=approved_with_conditions, CC BY 4.0 page text only; exclude product files/assets. Attribute Tales From The Unknown / Zach Havenlok, link license, indicate changes.
+
+4. Exhibit
+file=fetched/exhibit.md
+index_query_top_score=0.5531 => uniqueness=0.50
+lore_density=0.35 genre_match=0.75 uniqueness=0.50
+final=(0.35*0.4)+(0.75*0.35)+(0.50*0.25)=0.5275 verdict=dropped
+reason=Creepy gallery murder and dread are horror-adjacent, but the page labels a detective thriller; limited worldbuilding and below threshold.
+license=approved_with_conditions, CC BY 4.0 public page/original game text only; exclude separately credited photos, artwork, mock-ups, and other media. Attribute Clément Domergue and Firelights as applicable.
+
+5. The Lurking Fear
+file=fetched/the-lurking-fear.md
+index_query_top_score=0.5885 => uniqueness=0.50
+lore_density=0.10 genre_match=1.00 uniqueness=0.50
+final=(0.10*0.4)+(1.00*0.35)+(0.50*0.25)=0.5150 verdict=dropped
+reason=Explicit investigative horror fit, but the page excerpt is only a game description/recommendation and contains virtually no worldbuilding.
+license=approved_with_conditions, CC BY 4.0 page text only; exclude PDFs, character sheets, artwork, and other files. Credit Lyme Brackish, link license, indicate changes.
+
+6. R'lyeh
+file=fetched/rlyeh.md
+index_query_top_score=0.6115 => uniqueness=0.50
+lore_density=0.05 genre_match=1.00 uniqueness=0.50
+final=(0.05*0.4)+(1.00*0.35)+(0.50*0.25)=0.4950 verdict=dropped
+reason=Explicit horror/investigation/mystery intent, but approved page text describes game themes and safety guidance rather than substantive setting lore.
+license=approved_with_conditions, CC BY 4.0 page text only; exclude zine, character sheets, assets, and uncovered third-party material. Attribute R'lyeh and applicable DURF material.
+
+summary=scored=6 approved=0 dropped=6 generator_shortlist=0
+handoff=Empty shortlist; generator must create zero lore/campaign files for this run.

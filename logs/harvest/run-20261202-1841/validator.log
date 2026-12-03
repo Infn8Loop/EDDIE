@@ -1,0 +1,16 @@
+Run: run-20261202-1841
+Genre filter: horror
+Score threshold: 0.65
+Maximum output files: 100
+
+Read generator-output.json and confirmed files_written is empty and lore_files_written/campaign_files_written are both 0. Cross-checked source-scorer-output.json: generator_handoff.shortlist is empty (0 approved, 6 dropped), so no source-backed lore files were generated. No file-level source/license, frontmatter, format, word-count, or 40-consecutive-word overlap checks were applicable; no retries were needed.
+
+Searched both generated-content roots for run-specific filenames and run ID references; none found:
+- /home/remote/EDDIE/user-data/lore/
+- /home/remote/EDDIE/user-data/campaigns/
+
+Validated: 0
+Approved: 0
+Dropped: 0 generated files (all 6 scorer candidates were dropped upstream for not reaching threshold)
+Retries: 0
+Validator result: no generated files to validate; no unexpected run-specific lore or campaign files found.

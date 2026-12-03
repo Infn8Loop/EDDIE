@@ -1,0 +1,9 @@
+2026-12-02 | link-farmer | run-20261202-1841
+
+Status: horror candidate discovery complete; output saved to link-farmer-output.json.
+Run directory: /home/remote/EDDIE/logs/harvest/run-20261202-1841/
+Discovery scope: allowlisted sources on open5e.com, homebrewery.naturalcrit.com, and itch.io.
+Result: 13 candidate URLs; every relevance score is >= 0.65; all domains are allowlisted; candidate count is below the 100-file ceiling.
+Evidence: candidates were identified from search-result snippets. Candidate landing pages and source files were not fetched.
+License/fetch status: license hints quote search-result statements where available, otherwise mark reuse status unconfirmed. No final license approval was made and no source files were fetched.
+Handoff: candidate metadata, scores, and cautious license hints are in link-farmer-output.json for downstream review.
