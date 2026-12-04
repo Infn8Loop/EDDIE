@@ -1,0 +1,28 @@
+{
+  "session_config": {
+    "difficulty": "normal",
+    "gamemaster_creativity": "normal",
+    "active_rules_file": "rules.default.md",
+    "active_campaign_file": "",
+    "active_lore_files": [],
+    "genre": ""
+  },
+  "round_state": {
+    "round_number": 1,
+    "recorded_actions": {},
+    "ready_to_advance": false
+  },
+  "public_scene": {
+    "location": "Unknown",
+    "facing": "N",
+    "summary": "",
+    "visible_entities": [],
+    "story_phase": "1. Introduction"
+  },
+  "gm_secrets": {
+    "hidden_traps": [],
+    "npc_motives": {},
+    "unrevealed_exits": [],
+    "upcoming_twists": []
+  }
+}

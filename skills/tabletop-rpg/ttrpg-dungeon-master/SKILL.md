@@ -48,5 +48,6 @@ Run tabletop RPG sessions using the active ruleset, campaign starter or save, an
 
 - Do not force combat when dialogue resolves narrative tension—let player choice drive encounter outcome.
 - Preserve entity HP below 0 only when consequence is explicit; healing can stabilize unstable threats without death.
-- Map width must stay <= 48 characters per block; use ASCII art for spatial clarity.
-- Session saves default to `/scratch/ttrpg_session_N.md` where N increments each save; verify file count matches saved sessions.
+- Inventory tracking is **active in narration**; show party equipment mid-session without requiring a separate 'check inventory' step unless player asks.
+- On natural 1 (critical failure): include explicit consequence, but allow stabilization through next action or resource trade-off if fiction permits.
+- On natural 20 (critical success): grant bonus narrative edge or mechanical advantage; do not auto-combat unless danger exceeds party control.

@@ -21,8 +21,8 @@ Write only the one new file described below. Do not overwrite, rename, or edit a
 
 ## Step 1 — Choose a genre and style
 
-1. Read the style reference. It has ten numbered sections, from High / Epic Fantasy to Science Fantasy / Dying Earth.
-2. If the user named a genre, use the matching section. Otherwise, choose one of the ten sections at random; do not inspect existing campaigns to make this choice.
+1. Read `/home/remote/EDDIE/skills/tabletop-rpg/ttrpg-dungeon-master/references/literary-styles.md`; load it via the `ttrpg-dungeon-master` skill's `references/literary-styles.md` reference.
+2. If the user named a genre, use the matching section. Otherwise, choose one of the ten sections at random using an actual random draw (for example, `python3 -c "import random; print(random.randint(1,10))"`); do not choose by intuition or inspect existing campaigns to make this choice.
 3. Tell the user which section you chose in one line, then continue without waiting.
 4. Apply its story tropes, sentence rhythm and diction, sensory focus, and DM narration rules throughout the campaign starter.
 
@@ -30,7 +30,7 @@ Write only the one new file described below. Do not overwrite, rename, or edit a
 
 Choose a short kebab-case slug for the campaign, for example `the-ember-crown`. Check that `<slug>.md` in the campaign folder does not exist. If it exists, choose another slug and check that candidate.
 
-Draft the complete campaign in one pass, then write `/home/remote/EDDIE/user-data/campaigns/<slug>.md` using these headings:
+Draft the complete campaign in one pass, then write `/home/remote/EDDIE/user-data/campaigns/<slug>.md` using these headings. Check the candidate slug is unused before writing; if filesystem tools are available, verify the saved file and its required headings, opening ending, forbidden save headings, and word count after writing. Never overwrite an existing campaign.
 
 ```markdown
 # Campaign Starter: <Title>

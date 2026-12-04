@@ -13,12 +13,6 @@ __pycache__/
 user-data/**/*.index/
 .user-data/.vector_cache/
 
-# Active campaign saves
-user-data/saves/
-user-data/saves/*.save
-
 # OS-specific
 .DS_Store
 
-# Harvest run logs and artifacts
-/logs/harvest/

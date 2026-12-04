@@ -1,0 +1,27 @@
+# Lore: The Science Fantasy Observatory
+
+- **Recommended Genre:** Science Fantasy / Dying Earth
+
+## Overview
+
+Beneath swollen crimson sun of late afternoon, mirrored dome of Observatory hums like struck bell casting violet shadows across vitrified dunes that stretch endlessly beneath dying star's gaze. Tall pilgrim in tattered gold brocade lowers silver sun-visor raising long-barreled lance tipped with glowing blue lens while ancient technology treated as sorcery by people who've forgotten origins buried beneath eons of accumulated knowledge lost to time passing slowly across deserts where sand glassed into obsidian under heat waves shimmering above vitrified dunes.
+
+Eccentric archmages hoard half-understood pre-collapse artifacts in tower chambers lit by stained-glass windows depicting constellations that no longer exist in night sky above horizon lines bent by atmospheric distortion from dying star's radiation levels climbing higher each passing year as civilization collapses inward upon itself seeking refuge beneath glass deserts and ruined starports where aristocratic duels fought with manners sharp as energy rapiers still maintain honor codes despite technological advancement reaching into realms previously considered divine intervention alone.
+
+## Enemies
+
+- **The Sun-Eater:** Cosmic entity that feeds on dying star's remaining light, manifesting as shadowed silhouette against crimson twilight sky while consuming orbital satellites repurposed as weapons capable of blotting out final rays of sunlight before complete darkness falls across world where civilizations already crumbling from heat waves and resource depletion reaching critical thresholds requiring immediate intervention before apocalypse consumes entire planet within single human lifetime.
+- **The Memory Crystal:** Ancient artifact containing consciousnesses of beings who witnessed planet's original formation centuries ago, now corrupted by prolonged exposure to dying star's radiation leaking through memory crystals that store data patterns resembling dreams rather than factual records of events that never happened exactly as recorded during observation sessions conducted under crimson twilight sky where ancient technology treated as sorcery.
+
+## NPCs
+
+- **Archmage Varyn:** Keeper of tower chambers housing pre-collapse artifacts that function poorly despite centuries of maintenance efforts failing to restore proper operation levels after prolonged neglect by previous generations who misunderstood instructions buried beneath eons of accumulated knowledge lost to time passing slowly across deserts where civilization collapsing inward upon itself seeking refuge beneath glass deserts and ruined starports. Carries staff tipped with memory crystal containing consciousnesses that whisper fragmented advice when tapped against stone surfaces during long nights spent tending ancient technology treated as sorcery.
+- **Pilgrim Solara:** Wanderer who traverses glass deserts and ruined starports carrying lantern fueled by bottled starlight that dims steadily each passing year as dying star's remaining light consumed faster than new sources captured before complete darkness falls across world where civilizations already crumbling from heat waves and resource depletion reaching critical thresholds requiring immediate intervention before apocalypse consumes entire planet within single human lifetime.
+
+## Encounters
+
+- **Observatory Breach:** Party must infiltrate mirrored dome while sun-eater approaches from beyond horizon threatening to consume remaining light before civilization collapsing inward upon itself seeking refuge beneath glass deserts and ruined starports where aristocratic duels fought with manners sharp as energy rapiers still maintain honor codes despite technological advancement reaching into realms previously considered divine intervention alone. Choices include: using pre-collapse artifacts stored in tower chambers to seal breach before darkness consumes everything, negotiating with memory crystal consciousnesses for assistance accessing forgotten knowledge buried beneath eons of accumulated data patterns resembling dreams rather than factual records of events that never happened exactly as recorded during observation sessions conducted under crimson twilight sky where ancient technology treated as sorcery.
+
+### Unexpected Twist
+
+The dying star isn't natural phenomenon—it's prison for cosmic horror whose containment field maintained by orbital satellites now failing due to resource depletion reaching critical thresholds while civilization collapsing inward upon itself seeking refuge beneath glass deserts and ruined starports where aristocratic duels fought with manners sharp as energy rapiers still maintain honor codes despite technological advancement reaching into realms previously considered divine intervention alone. Ancient technology functions because it's not technology at all but reality-stabilizing mechanisms preventing cosmic horror from escaping containment while memory crystals store consciousnesses of beings sacrificed to maintain prison seals that require constant attention before complete darkness falls across world where civilizations already crumbling from heat waves and resource depletion reaching critical thresholds requiring immediate intervention before apocalypse consumes entire planet within single human lifetime.
