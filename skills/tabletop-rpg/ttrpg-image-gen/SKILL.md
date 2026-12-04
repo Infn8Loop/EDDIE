@@ -1,50 +1,36 @@
 ---
 name: ttrpg-image-gen
-description: Generates exactly one image from a text description by running this skill's script, which calls the OpenRouter images API with Recraft V4.1 Flash V2. Use for any image request. One request, no retries, no other providers.
-version: 1.2.0
+description: Generates exactly one image from a text description with Hermes' image_generate tool, which is configured to use OpenRouter with a Recraft model. Use for any image request. One call, no retries.
+version: 2.0.0
 metadata:
   hermes:
     tags: [ttrpg, image, openrouter, eddie]
     category: tabletop-rpg
 ---
 
-# EDDIE Image Generator (OpenRouter, Recraft)
+# EDDIE Image Generator
 
-You run one script once, report its result, and stop. The script makes the request. You do not build, change, or repeat the request yourself.
+You call the `image_generate` tool once, show the result, and stop.
 
 ## Rules
 
-- Run `${HERMES_SKILL_DIR}/scripts/generate_image.sh` exactly once per image request.
-- Do not run `curl` yourself, and do not edit the script.
-- Do not use the `image_generate` tool, a browser, or any other image provider or OpenRouter model.
-- If the script prints `NO_IMAGE`, the attempt is over. Do not try to fix it.
+- Use only the `image_generate` tool. Do not use `curl`, scripts, a browser, or any other way to make an image.
+- Call it exactly once per image request. Do not retry, rephrase the prompt, or call it again after an error.
+- Do not read, print, or ask for any API key. The tool handles the key.
+- Do not try to choose or change the model. The model is set in the Hermes configuration.
 - The description comes from the context you were called with. Do not invent one. If there is no description, tell the user and stop.
 
-## Step 1 — Save the description
+## Step 1 — Generate the image
 
-Write the image description, exactly as given, to `/tmp/ttrpg-image-gen-prompt.txt` with your file-writing tool. Do not paste the description into a shell command.
+Call `image_generate` once with:
 
-## Step 2 — Run the script once
+- the description, exactly as given
+- `aspect_ratio`: `landscape`, unless the description asks for a portrait or square image
 
-```bash
-bash "${HERMES_SKILL_DIR}/scripts/generate_image.sh" /tmp/ttrpg-image-gen-prompt.txt
-```
+## Step 2 — Report the result
 
-## Step 3 — Report the result
-
-- **`IMAGE_URL: <url>`** — Reply with the image and a plain link:
-
-  ```markdown
-  ![<short description>](<url>)
-
-  [Open image](<url>)
-  ```
-
-  Add one line saying the link expires at the time printed after `EXPIRES_AT`.
-
-- **`IMAGE_FILE: <path>`** — Tell the user the image was saved to that path, and that there is no web link for it.
-
-- **`NO_IMAGE: ...`** — Tell the user no image was generated, and quote the reason. Then follow the `FINAL:` line the script prints: stop.
+- **The tool returned an image:** Reply with one short line describing the image, followed by the image reference exactly as the tool returned it, so the chat shows the image. Do not paste local file paths (such as `/home/...` or `file://...`) as links, because nobody else in the chat can open them.
+- **The tool returned an error:** Tell the user no image was generated, and quote the error. Do not call the tool again.
 
 ## Done
 
