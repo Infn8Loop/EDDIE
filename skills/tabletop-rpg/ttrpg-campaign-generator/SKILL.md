@@ -1,35 +1,34 @@
 ---
 name: ttrpg-campaign-generator
-description: Generates a new EDDIE campaign starter in hero's-journey form plus one short matching lore file, using a genre and literary style from the DM's literary-styles reference. Writes two files, then stops and asks the user what to do next.
+description: Generates one genre-styled EDDIE campaign starter.
 version: 1.0.0
 metadata:
   hermes:
-    tags: [ttrpg, campaign, lore, generator, eddie]
+    tags: [ttrpg, campaign, generator, eddie]
     category: tabletop-rpg
 ---
 
 # EDDIE Campaign Generator
 
-You write one campaign starter and one short lore file, then stop. You do not run a game session, index lore, search the web, or edit any existing file.
+You write one campaign starter then stop. You do not run a game session, generate lore, search the web, or edit any existing file.
 
 ## Paths
 
 - **Style reference (read only):** `/home/remote/EDDIE/skills/tabletop-rpg/ttrpg-dungeon-master/references/literary-styles.md`
 - **Campaign output folder:** `/home/remote/EDDIE/user-data/campaigns/`
-- **Lore output folder:** `/home/remote/EDDIE/user-data/lore/`
 
-Write only the two new files described below. Do not overwrite, rename, or edit any file that already exists.
+Write only the one new file described below. Do not overwrite, rename, or edit any file that already exists.
 
 ## Step 1 — Choose a genre and style
 
 1. Read the style reference. It has ten numbered sections, from High / Epic Fantasy to Science Fantasy / Dying Earth.
 2. If the user named a genre, use the matching section. Otherwise, list the files in the campaign folder and pick a section whose genre none of them already uses.
 3. Tell the user which section you chose in one line, then continue without waiting.
-4. From that section, use its story tropes, sentence rhythm and diction, sensory focus, and DM narration rules. Use them for every part of both files.
+4. From that section, use its story tropes, sentence rhythm and diction, sensory focus, and DM narration rules throughout the campaign starter.
 
 ## Step 2 — Write the campaign starter
 
-Choose a short kebab-case slug for the campaign, for example `the-ember-crown`. Check that neither `<slug>.md` in the campaign folder nor `<slug>-lore.md` in the lore folder exists. If either exists, choose a different slug.
+Choose a short kebab-case slug for the campaign, for example `the-ember-crown`. Check that `<slug>.md` in the campaign folder does not exist. If it exists, choose a different slug.
 
 Write `/home/remote/EDDIE/user-data/campaigns/<slug>.md` in this structure, using these headings exactly:
 
@@ -38,7 +37,6 @@ Write `/home/remote/EDDIE/user-data/campaigns/<slug>.md` in this structure, usin
 
 - **Recommended Genre:** <section name from the style reference>
 - **Default Tone:** <three to six words>
-- **Recommended Lore Files:** `<slug>-lore.md`
 - **Starting Location:** <place name>
 - **Starting Facing:** `<N, E, S, or W>`
 
@@ -90,72 +88,16 @@ Rules for the campaign file:
 - Do not use the headings `Session Recap` or `Party Status`. The session loader treats files with those headings as save files, not starters.
 - Use invented names and places only. Do not copy text, names, or settings from published books, games, or films.
 
-## Step 3 — Review the campaign and decide the lore
+## Step 3 — Check the file
 
-Re-read the campaign file you wrote. List, for yourself, what a GM would need to look up during play:
-
-- the world or region and its history
-- the factions and what each wants
-- the creatures the party will meet, including any from the Tests and the Ordeal
-- the named NPCs
-- the places in Opening Locations & Hazards
-
-Write lore only for things the campaign actually uses. Do not invent extra regions or factions.
-
-## Step 4 — Write the lore file
-
-Write `/home/remote/EDDIE/user-data/lore/<slug>-lore.md`:
-
-```markdown
-# <World or Region Name> — Lore
-
-## The World
-<History and setting, as commonly known in the world>
-
-## Places
-- **<Place>:** <what it is and what is known about it>
-
-## Factions
-- **<Faction>:** <who they are and what they want, publicly>
-
-## Creatures
-- **<Creature>:** <appearance, habits, known weaknesses, typical threat>
-
-## Notable People
-- **<NPC>:** <public reputation and role>
-
-## Encounters & Customs
-- <Local customs, taboos, or rules a traveler would hear about>
-```
-
-Rules for the lore file:
-
-- Keep it between 400 and 850 words. Files up to 900 words are loaded directly into a session, so staying under that keeps the lore inline.
-- Write it as encyclopedic fact, in the style section's diction. No read-aloud narration, and no "What do you do next?".
-- Do not include GM secrets or hidden truths. Lore is what people in the world know or believe. Rumors are allowed if they are labeled as rumors.
-- Every place, creature, faction, and NPC named in the lore must appear in the campaign file.
-
-## Step 5 — Check both files
-
-1. Read both files back.
-2. Confirm the campaign's `Recommended Lore Files` line names the exact lore filename.
-3. Confirm the Read-Aloud Opening ends with "What do you do next?".
-4. Count the words in each file and confirm they are inside the limits. If not, edit only the file you just wrote.
+1. Read the campaign file back.
+2. Confirm the Read-Aloud Opening ends with "What do you do next?".
+3. Count the words in the file and confirm it is inside the 700-to-1,200-word limit. If not, edit only the file you just wrote.
 
 ## Done
 
 Stop processing. Report to the user:
 
 - the chosen genre and style section
-- the two file paths and their word counts
+- the one file path and word count
 - one sentence summarizing the campaign premise
-
-Then check your context. If the session shows how much of the context window is used, report it. If more than about 70 percent is used, recommend starting a new session before doing more.
-
-Ask the user which they want next:
-
-1. Read the campaign file or the lore file.
-2. Index the new lore with `python3 /home/remote/EDDIE/skills/tabletop-rpg/ttrpg-lore-rag/scripts/ingest_lore.py --files <slug>-lore.md`.
-3. Nothing for now.
-
-Wait for the user's answer. Do not run the ingest script without their approval.
