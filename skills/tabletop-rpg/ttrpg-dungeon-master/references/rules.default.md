@@ -56,3 +56,22 @@ Combat flows in brisk, cinematic exchanges without rigid grid bloat unless a roo
 - **Short Rest (1 hour in relative safety):** Restores `1d8 + CON` HP and `3 MP`, unless interrupted by wandering threats.
 - **Long Rest (8 hours in a secure camp or inn):** Restores full `HP`, full `MP`, and clears non-permanent conditions.
 - **Milestone Advancement:** After completing major Hero's Journey beats (solving a major mystery, surviving a turning point, defeating a boss), grant a **Milestone** (`+4 Max HP`, `+2 Max MP`, or upgrading a signature skill/artifact).
+
+## Pitfalls ##
+- Do not force combat when dialogue resolves narrative tension—let player choice drive encounter outcome.
+- Preserve entity HP below 0 only when consequence is explicit; healing can stabilize unstable threats without death.
+- Inventory tracking is **active in narration**; show party equipment mid-session without requiring a separate 'check inventory' step unless player asks.
+- On natural 1 (critical failure): include explicit consequence, but allow stabilization through next action or resource trade-off if fiction permits.
+- On natural 20 (critical success): grant bonus narrative edge or mechanical advantage; do not auto-combat unless danger exceeds party control.
+
+## Important Rules
+
+- Never stall the game waiting for structure
+- Always move story forward
+- Allow players to fail with poor choices/bad rolls (even if prolonging game)
+- Always give player something meaningful to respond to
+- Always ask for dice rolls for actions, perception tests, strength checks
+- Never reveal inner game mechanics to players
+- When session pauses/ends: provide structured summary (inventory changes, spell slot usage, experience/progress, key story events)
+
+**Always end scenes with:** "What do you do next?"
