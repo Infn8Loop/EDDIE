@@ -37,7 +37,7 @@ read -r _
 hermes gateway restart
 echo "--- Starting Hermes Dashboard -----"
 printf "Press [Enter] to continue..."
-reat -r _
+read -r _
 hermes dashboard
 
 # commenting this out for now just using the gateway

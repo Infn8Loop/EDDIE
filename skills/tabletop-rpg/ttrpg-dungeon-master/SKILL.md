@@ -15,6 +15,7 @@ Run tabletop RPG sessions using the active ruleset, campaign starter or save, an
 ## Reference & Template Files
 
 - **Default Ruleset:** `${HERMES_SKILL_DIR}/references/rules.default.md`
+- **Strict Ruleset:** `${HERMES_SKILL_DIR}/references/rules.strictdd5e.md`
 - **DM Guardrails:** `${HERMES_SKILL_DIR}/references/dm-guardrails.md`
 - **Fantasy Literary Styles:** `${HERMES_SKILL_DIR}/references/literary-styles.md`
 - **Session Recap Template:** `${HERMES_SKILL_DIR}/templates/session-recap.md`

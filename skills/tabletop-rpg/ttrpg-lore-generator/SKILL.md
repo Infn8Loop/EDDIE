@@ -28,7 +28,7 @@ Write only the one new file described below. Do not overwrite, rename, or edit a
 
 ## Step 2 — Write the lore file
 
-Write a short lore document in `/home/remote/EDDIE/user-data/lore/<slug>-lore.md` using the chosen genre and style. The file should have this structure:
+Write a lore document of 500 words or more in `/home/remote/EDDIE/user-data/lore/<slug>-lore.md` using the chosen genre and style. The file should have this structure:
 
 ```markdown
 # Lore: <Title>
